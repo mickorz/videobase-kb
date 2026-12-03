@@ -2,3 +2,7 @@
 	path = thirdparties/motlab
 	url = https://github.com/staryone/motlab.git
 	branch = main
+[submodule "thirdparties/chao-remotion"]
+	path = thirdparties/chao-remotion
+	url = https://github.com/itwanger/chao-remotion.git
+	branch = main
